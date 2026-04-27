@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "java -jar target/MoroccoCraft-0.0.1-SNAPSHOT-shaded.jar",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
